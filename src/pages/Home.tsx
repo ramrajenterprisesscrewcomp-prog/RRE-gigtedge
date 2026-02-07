@@ -1,5 +1,5 @@
 import { Helmet } from "react-helmet-async";
-import { ArrowRight, Box, ShieldCheck, Truck } from "lucide-react";
+import { Box, ShieldCheck, Truck } from "lucide-react";
 import { Button } from "../components/ui/Button";
 import { Container } from "../components/ui/Container";
 import { Section } from "../components/ui/Section";

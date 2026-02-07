@@ -4,7 +4,7 @@ import path from 'path'
 
 // https://vitejs.dev/config/
 export default defineConfig({
-    base: "/RRE-gift/",
+    base: "/RRE-gigtedge/",
     plugins: [react()],
     resolve: {
         alias: {
